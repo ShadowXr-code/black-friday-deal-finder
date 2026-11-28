@@ -1,5 +1,9 @@
 # Deal Check — Black Friday 2026, verified deal by deal
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/ShadowXr-code/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/ShadowXr-code/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 A hand-checked Black Friday & Cyber Monday 2026 deal finder: 15 real deals
 across Tech, Home & Kitchen, Gaming and Wearables, each with its store, sale
 price, usual price, discount, the time its price was checked, and an honest

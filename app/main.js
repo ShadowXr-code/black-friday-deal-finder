@@ -15,6 +15,16 @@ const storeEl = document.getElementById("store");
 const minOffEl = document.getElementById("minoff");
 const sortEl = document.getElementById("sort");
 
+// "Strongest deals only" toggle: shows only the two strongest verdicts —
+// New low and Strong price — hiding the single "Really a deal" card.
+// Built here so the filter lives with the other controls; off by default,
+// so the homepage renders exactly as before until the shopper opts in.
+const verifiedLabel = document.createElement("label");
+verifiedLabel.className = "verified";
+verifiedLabel.innerHTML = `<input type="checkbox" id="verified"> Strongest deals only`;
+document.querySelector(".filters").appendChild(verifiedLabel);
+const verifiedBox = verifiedLabel.querySelector("input");
+
 for (const c of [...new Set(DEALS.map((d) => d.category))].sort()) {
   const o = document.createElement("option");
   o.value = c;
@@ -79,6 +89,7 @@ function render() {
     if (cat && d.category !== cat) return false;
     if (store && d.store !== store) return false;
     if (pctOff(d) < minOff) return false;
+    if (verifiedBox.checked && d.verdict !== "new-low" && d.verdict !== "strong") return false;
     if (q && !(d.product + " " + d.store + " " + d.category).toLowerCase().includes(q)) return false;
     return true;
   });
@@ -105,7 +116,7 @@ function render() {
   }
 }
 
-for (const el of [qEl, catEl, storeEl, minOffEl, sortEl]) {
+for (const el of [qEl, catEl, storeEl, minOffEl, sortEl, verifiedBox]) {
   el.addEventListener("input", render);
 }
 render();

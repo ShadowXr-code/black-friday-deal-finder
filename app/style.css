@@ -1,0 +1,83 @@
+:root {
+  --ink: #1d1a16;
+  --muted: #6b6259;
+  --paper: #fff8ec;
+  --card: #ffffff;
+  --line: #e8dcc8;
+  --red: #c22e1f;
+  --green: #1e7a34;
+  --amber: #8a5a00;
+  --accent: #c22e1f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.45;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+.top {
+  background: #1d1a16;
+  color: #fff8ec;
+  padding: 34px 0 26px;
+  border-bottom: 5px solid var(--red);
+}
+.kicker { margin: 0 0 6px; font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #f0c94a; }
+.top h1 { margin: 0; font-size: 44px; line-height: 1.05; }
+.sub { max-width: 640px; color: #e8dcc8; font-size: 17px; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; font-family: system-ui, sans-serif; }
+.stats span { background: #2c2822; border: 1px solid #4a443a; border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+.stats b { color: #f0c94a; }
+
+.controls { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 18px 0 8px; }
+#q {
+  width: 100%; padding: 12px 14px; font-size: 17px; font-family: system-ui, sans-serif;
+  border: 2px solid var(--ink); border-radius: 8px; background: #fff;
+}
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.filters label { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+.filters select { font-size: 15px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-family: system-ui, sans-serif; }
+.count { font-family: system-ui, sans-serif; color: var(--muted); font-size: 14px; margin: 10px 2px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 16px; display: flex; flex-direction: column; gap: 8px;
+}
+.card h2 { margin: 0; font-size: 20px; line-height: 1.25; }
+.meta { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted); }
+.meta b { color: var(--ink); }
+.prices { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.sale { font-size: 30px; font-weight: 700; color: var(--red); }
+.was { font-size: 16px; color: var(--muted); text-decoration: line-through; }
+.off { font-family: system-ui, sans-serif; font-size: 13px; font-weight: 700; color: #fff; background: var(--red); border-radius: 999px; padding: 3px 9px; }
+.save { font-family: system-ui, sans-serif; font-size: 14px; color: var(--green); font-weight: 600; }
+.badge { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; border-radius: 999px; padding: 4px 10px; width: fit-content; }
+.badge.new-low { background: #d9f2df; color: var(--green); border: 1px solid #9fd6ac; }
+.badge.strong { background: #fdf0d5; color: var(--amber); border: 1px solid #f0c94a; }
+.badge.real-deal { background: #e3ecfd; color: #1d4ed8; border: 1px solid #a9c2f5; }
+.note { font-size: 15px; margin: 0; }
+.src { font-family: system-ui, sans-serif; font-size: 12px; color: var(--muted); margin: 0; }
+.buy {
+  margin-top: auto; display: inline-block; text-align: center; font-family: system-ui, sans-serif;
+  font-weight: 700; font-size: 15px; color: #fff; background: var(--ink); border-radius: 8px;
+  padding: 11px 14px; text-decoration: none;
+}
+.buy:hover { background: var(--red); }
+.empty { font-size: 17px; color: var(--muted); padding: 20px 4px; }
+
+.legend { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin: 22px 0; }
+.legend h2 { margin: 0 0 10px; font-size: 22px; }
+.legend ul { margin: 0 0 10px; padding-left: 18px; }
+.legend li { margin: 6px 0; font-size: 15px; }
+.fine { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted); }
+footer { padding: 10px 16px 30px; }
+
+@media (max-width: 560px) {
+  .top h1 { font-size: 34px; }
+  .sub { font-size: 15px; }
+  .filters label { flex: 1 1 45%; }
+  .filters select { width: 100%; }
+}

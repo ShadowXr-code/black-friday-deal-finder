@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Check — Black Friday 2026, verified deal by deal</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Black Friday &amp; Cyber Monday 2026 · Prices checked 29 Nov 2026</p>
+    <h1>Deal Check</h1>
+    <p class="sub">Fifteen real deals, each one read and checked by hand — sale price against
+    usual price, with an honest verdict on whether it is really a deal. No invented
+    prices, no inflated was-prices left unchallenged.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <input id="q" type="search" placeholder="Search deals — try “vacuum”, “AirPods”, “Nintendo”…" autocomplete="off">
+    <div class="filters">
+      <label>Category
+        <select id="cat"><option value="">All categories</option></select>
+      </label>
+      <label>Store
+        <select id="store"><option value="">All stores</option></select>
+      </label>
+      <label>Discount at least
+        <select id="minoff">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="off">Biggest discount first</option>
+          <option value="save">Biggest saving first</option>
+          <option value="price">Lowest price first</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid"></section>
+
+  <section class="legend" aria-label="How the verdicts work">
+    <h2>How the verdicts work</h2>
+    <ul>
+      <li><span class="badge new-low">New low</span> — the lowest price we could find for this product: a genuine record low.</li>
+      <li><span class="badge strong">Strong price</span> — a big, real cut. The was-price may overstate the saving; the note on the card says so when it does.</li>
+      <li><span class="badge real-deal">Really a deal</span> — a modest cut, but a real one: the first or only discount on the item.</li>
+    </ul>
+    <p class="fine" id="checked-note"></p>
+    <p class="fine">Where we checked: Yahoo Shopping, Product Bible, Inksight, Koupon, Bob Vila,
+    Tom&rsquo;s Guide, ComicBook, Talking Pretty, Medium, Nerdsnack and The Black Friday —
+    each a deals source that names the store. Deal links go to the store&rsquo;s own search
+    for the product, so you land on the live listing. Prices change fast in a sale:
+    always confirm the price in your cart before you pay.</p>
+  </section>
+</main>
+
+<footer class="wrap fine">
+  <p>Deal Check — a hand-checked Black Friday 2026 deal finder. Not affiliated with any store.
+  Prices are in US dollars, as listed by the named sources.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
